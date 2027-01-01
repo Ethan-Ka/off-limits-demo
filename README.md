@@ -8,7 +8,9 @@ This is a playtest. It's unfinished, and things will break.
 
 ## Download
 
-Get the newest zip from [Releases](https://github.com/Ethan-Ka/off-limits-demo/releases/latest). Pick MAC or WINDOWS. Ignore the "Source code" files, the game isn't in them.
+**[Download the latest release](https://github.com/Ethan-Ka/off-limits-demo/releases/latest)**
+
+Pick MAC or WINDOWS. Ignore the "Source code" files, the game isn't in them.
 
 **Mac**
 1. Unzip it and move the folder out of Downloads.
