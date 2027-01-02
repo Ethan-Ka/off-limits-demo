@@ -14,10 +14,7 @@ Pick MAC or WINDOWS. Ignore the "Source code" files, the game isn't in them.
 
 **Mac**
 1. Unzip it and move the folder out of Downloads.
-2. Double click Off Limits. If your Mac blocks it, close the warning. Don't move the game to the Trash.
-3. Open the Apple menu, then System Settings. Go to Privacy & Security and scroll down to Security.
-4. Click Open Anyway next to Off Limits. It's usually there for about an hour after you tried to open the game.
-5. Confirm, then enter your Mac password or use Touch ID.
+2. Double click Off Limits. If your Mac asks, click Open.
 
 **Windows**
 1. Right click the zip and choose Extract All.
